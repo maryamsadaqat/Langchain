@@ -3,7 +3,7 @@ from langchain_core.prompts import PromptTemplate
 from langchain_classic.output_parsers import StructuredOutputParser, ResponseSchema
 import os
 
-os.environ['HF_HOME'] = 'D:/Langchain-Models/huggingface_cache'
+os.environ['HF_HOME'] = 'D:/Langchain/huggingface_cache'
 
 llm = HuggingFacePipeline.from_model_id(
     model_id="Qwen/Qwen2.5-1.5B-Instruct",

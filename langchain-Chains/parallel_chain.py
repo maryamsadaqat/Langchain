@@ -4,7 +4,7 @@ from langchain_core.output_parsers import StrOutputParser
 from langchain_core.runnables import RunnableParallel
 import os
 
-os.environ['HF_HOME'] = 'D:/Langchain-Models/huggingface_cache'
+os.environ['HF_HOME'] = 'D:/Langchain/huggingface_cache'
 
 prompt1 = PromptTemplate(
     template='Generate short and simple notes from the following text \n {text}',

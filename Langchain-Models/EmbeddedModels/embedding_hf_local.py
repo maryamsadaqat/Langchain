@@ -1,7 +1,7 @@
 from langchain_huggingface import HuggingFaceEmbeddings
 import os
 
-os.environ['HF_HOME'] = 'D:/Langchain-Models/huggingface_cache'
+os.environ['HF_HOME'] = 'D:/Langchain/huggingface_cache'
 
 embeddings = HuggingFaceEmbeddings(model_name='sentence-transformers/all-MiniLM-L6-v2')
 

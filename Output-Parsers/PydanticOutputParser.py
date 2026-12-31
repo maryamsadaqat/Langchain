@@ -4,7 +4,7 @@ from langchain_core.output_parsers import PydanticOutputParser
 from pydantic import BaseModel, Field
 import os
 
-os.environ['HF_HOME'] = 'D:/Langchain-Models/huggingface_cache'
+os.environ['HF_HOME'] = 'D:/Langchain/huggingface_cache'
 
 llm = HuggingFacePipeline.from_model_id(
     model_id="Qwen/Qwen2.5-1.5B-Instruct",

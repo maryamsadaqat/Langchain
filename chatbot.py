@@ -1,5 +1,8 @@
 from langchain_huggingface import ChatHuggingFace, HuggingFacePipeline
 from langchain_core.messages import SystemMessage, HumanMessage, AIMessage
+import os
+
+os.environ['HF_HOME'] = 'D:/Langchain/huggingface_cache'
 
 llm = HuggingFacePipeline.from_model_id(
     model_id="TinyLlama/TinyLlama-1.1B-Chat-v1.0",
