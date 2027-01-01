@@ -14,7 +14,7 @@ Terrorism is a big danger to peace and safety. It causes harm to people and crea
 """
 
 splitter = SemanticChunker(
-    embeddings, breakpoint_threshold_type='standard_deviation', breakpoint_threshold_amount=3
+    embeddings, breakpoint_threshold_type='standard_deviation', breakpoint_threshold_amount=2
 )
 
 docs = splitter.create_documents([text])
